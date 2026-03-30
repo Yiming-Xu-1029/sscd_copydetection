@@ -1,0 +1,11 @@
+==================================================
+Query: brain1.jpeg
+==================================================
+1. brain1.jpeg: 1.0000
+2. brain2.jpeg: 0.5174
+3. spleen_img_08.png: 0.1922
+4. spleen_img_13.png: 0.1900
+5. spleen_img_07.png: 0.1869
+6. spleen_img_17.png: 0.1862
+7. spleen_img_10.png: 0.1821
+8. spleen_img_12.png: 0.1812

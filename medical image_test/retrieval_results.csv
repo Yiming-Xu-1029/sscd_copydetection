@@ -1,0 +1,6 @@
+Rank,Image_Path,Match_Score
+1,/Users/xuyiming/Desktop/dino/medical image_test/heart1.jpeg,1.0
+2,/Users/xuyiming/Desktop/dino/medical image_test/lung1.jpeg,0.06733442144504385
+3,/Users/xuyiming/Desktop/dino/medical image_test/heart3.jpeg,0.061246014101624946
+4,/Users/xuyiming/Desktop/dino/medical image_test/ct1.png,0.06094068578771643
+5,/Users/xuyiming/Desktop/dino/medical image_test/ct2.png,0.05590762576541385
